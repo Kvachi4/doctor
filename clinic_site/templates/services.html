@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}მომსახურებები{% endblock %}
+
+{% block content %}
+<h1 class="text-center mb-5">ჩვენი მომსახურებები</h1>
+
+<div class="row justify-content-center">
+    <div class="col-lg-8 col-xl-10">  <!-- ვიწრო სვეტი, შუაში გასწორებული -->
+
+        <ol class="list-group list-group-numbered">  <!-- დანომრილი სია -->
+            {% for service in services %}
+            <li class="list-group-item py-4">
+                <div class="ms-2 me-auto">
+                    <div class="fw-bold fs-5 text-primary">{{ service.title }}</div>
+                    <p class="mb-1 mt-2 text-muted">{{ service.description|linebreaks }}</p>
+                </div>
+            </li>
+            {% empty %}
+            <li class="list-group-item text-center text-muted py-4">
+                მომსახურებები ჯერ არ არის დამატებული.
+            </li>
+            {% endfor %}
+        </ol>
+
+    </div>
+</div>
+
+{% endblock %}

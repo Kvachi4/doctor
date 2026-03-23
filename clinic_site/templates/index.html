@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}მთავარი{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="bg-light p-5 rounded text-center mb-5">
+    <h1 class="display-4 fw-bold text-primary">კეთილი იყოს თქვენი მობრძანება</h1>
+    <p class="lead">ჩვენი კლინიკა გთავაზობთ მაღალი ხარისხის გინეკოლოგიურ და სამეანო მომსახურებას</p>
+    <a href="{% url 'services' %}" class="btn btn-primary btn-lg">იხილეთ მომსახურებები</a>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="text-center">
+            <img src="{% static 'images/doctor-icon.svg' %}" alt="ექიმები" width="80">
+            <h3>პროფესიონალი ექიმები</h3>
+            <p>გამოცდილი სპეციალისტები</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="text-center">
+            <img src="{% static 'images/modern-equipment.svg' %}" alt="აღჭურვილობა" width="80">
+            <h3>თანამედროვე აღჭურვილობა</h3>
+            <p>უმაღლესი სტანდარტები</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="text-center">
+            <img src="{% static 'images/care.svg' %}" alt="მოვლა" width="80">
+            <h3>ინდივიდუალური მიდგომა</h3>
+            <p>თითოეული პაციენტისთვის</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
